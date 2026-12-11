@@ -127,6 +127,7 @@ locals {
     hibp_tracking_only                         = var.hibp_tracking_only
     hibp_notification_bcc                      = var.hibp_notification_bcc
     hr_notifications_email                     = var.hr_notifications_email
+    idp_api_host                               = var.idp_api_host
     idp_display_name                           = var.idp_display_name
     idp_name                                   = var.idp_name
     inactive_user_period                       = var.inactive_user_period

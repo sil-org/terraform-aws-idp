@@ -210,6 +210,12 @@ variable "hr_notifications_email" {
   default     = ""
 }
 
+variable "idp_api_host" {
+  description = "API host for IdP, e.g. login.example.com."
+  type        = string
+  default     = ""
+}
+
 variable "idp_display_name" {
   description = "Display name for IdP."
   type        = string
